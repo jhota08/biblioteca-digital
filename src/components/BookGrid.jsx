@@ -39,21 +39,21 @@ export default function BookGrid({ books, onToggleLoan }) {
   return (
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {books.map((book) => {
-        const { id, title, author, genre, pages, available, coverColor, coverImage, year } = book;
+        const { id, title, author, genre, pages, available, coverImage, year } = book;
 
         return (
           <Card
             key={id}
-            className="group flex flex-col justify-between overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+            className="group flex flex-col justify-between overflow-hidden rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             <div>
-              <div className={`relative h-48 w-full overflow-hidden flex items-center justify-center bg-secondary/30 ${coverColor}`}>
+              <div className="relative h-64 w-full overflow-hidden rounded-t-xl">
                 <img
                   src={coverImage}
                   alt={`Capa de ${title}`}
-                  className="h-full w-full object-contain p-2 transition-transform duration-500 group-hover:scale-105"
+                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
                 <span className="absolute bottom-3 left-3 rounded-md bg-black/75 px-2.5 py-0.5 text-[11px] font-semibold tracking-wider text-white uppercase backdrop-blur-xs shadow-sm">
                   {genre}
                 </span>

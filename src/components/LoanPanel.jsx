@@ -9,7 +9,7 @@ export default function LoanPanel({ loanedBooks, onReturnBook }) {
       </CardHeader>
       <CardContent>
         {loanedBooks.length === 0 ? (
-          <p className="text-sm text-muted-foreground">Nenhum livro emprestado no momento.</p>
+          <p className="text-sm text-muted-foreground">Nenhum livro emprestado no momento</p>
         ) : (
           <ul className="space-y-3">
             {loanedBooks.map((book) => (

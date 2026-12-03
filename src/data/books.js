@@ -43,7 +43,7 @@ export const initialBooks = [
     year: 2019,
     available: false,
     coverColor: "bg-emerald-800",
-    coverImage: "/ia.png",
+    coverImage: "/kai.png",
   },
   {
     id: 5,
@@ -65,7 +65,7 @@ export const initialBooks = [
     year: 1943,
     available: true,
     coverColor: "bg-yellow-800",
-    coverImage: "/pequeno-principe.png",
+    coverImage: "/principe.png",
   },
   {
     id: 7,
@@ -98,7 +98,7 @@ export const initialBooks = [
     year: 2020,
     available: true,
     coverColor: "bg-cyan-800",
-    coverImage: "/engenharia-software.png",
+    coverImage: "/engenharia.png",
   },
   {
     id: 10,
@@ -109,6 +109,6 @@ export const initialBooks = [
     year: 2018,
     available: true,
     coverColor: "bg-purple-800",
-    coverImage: "/stephen-hawking.png",
+    coverImage: "/breve.png",
   }
 ];
