@@ -47,14 +47,14 @@ export default function BookGrid({ books, onToggleLoan }) {
             className="group flex flex-col justify-between overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             <div>
-              <div className={`relative h-40 w-full overflow-hidden ${coverColor}`}>
+              <div className={`relative h-48 w-full overflow-hidden flex items-center justify-center bg-secondary/30 ${coverColor}`}>
                 <img
                   src={coverImage}
                   alt={`Capa de ${title}`}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="h-full w-full object-contain p-2 transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-                <span className="absolute bottom-3 left-3 rounded-md bg-black/60 px-2.5 py-0.5 text-[11px] font-semibold tracking-wider text-white uppercase backdrop-blur-xs">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+                <span className="absolute bottom-3 left-3 rounded-md bg-black/75 px-2.5 py-0.5 text-[11px] font-semibold tracking-wider text-white uppercase backdrop-blur-xs shadow-sm">
                   {genre}
                 </span>
               </div>
