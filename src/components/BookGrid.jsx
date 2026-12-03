@@ -47,14 +47,14 @@ export default function BookGrid({ books, onToggleLoan }) {
             className="group flex flex-col justify-between overflow-hidden rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             <div>
-              <div className="relative h-64 w-full overflow-hidden rounded-t-xl">
+              <div className="relative h-48 w-full overflow-hidden bg-zinc-900">
                 <img
                   src={coverImage}
                   alt={`Capa de ${title}`}
                   className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
-                <span className="absolute bottom-3 left-3 rounded-md bg-black/75 px-2.5 py-0.5 text-[11px] font-semibold tracking-wider text-white uppercase backdrop-blur-xs shadow-sm">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent pointer-events-none" />
+                <span className="absolute bottom-3 left-3 rounded-md bg-amber-100/90 px-2.5 py-0.5 text-[11px] font-semibold tracking-wider text-amber-900 uppercase backdrop-blur-xs shadow-sm dark:bg-zinc-800/90 dark:text-white">
                   {genre}
                 </span>
               </div>
@@ -86,7 +86,11 @@ export default function BookGrid({ books, onToggleLoan }) {
 
             <CardFooter className="flex flex-col gap-2">
               <Button
-                className="w-full cursor-pointer"
+                className={`w-full cursor-pointer transition-colors ${
+                  available
+                    ? "bg-amber-700 text-white hover:bg-amber-800 dark:bg-white dark:text-black dark:hover:bg-zinc-200"
+                    : ""
+                }`}
                 variant={available ? "default" : "secondary"}
                 disabled={!available}
                 onClick={() => {
