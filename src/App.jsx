@@ -79,7 +79,7 @@ export default function App() {
                 Biblioteca Digital Acadêmica
               </h2>
               <p className="mt-1 max-w-md text-xs text-zinc-200 sm:text-sm">
-                Explore nossa biblioteca digital com 10 obras fundamentais, consulte disponibilidades e gerencie seus empréstimos.
+                Explore nosso catálogo digital com 10 títulos incríveis, verifique o que está disponível e organize suas próximas leituras.
               </p>
             </div>
           </div>
@@ -110,7 +110,7 @@ export default function App() {
 
       <footer className="mt-16 border-t border-border bg-card py-6 text-xs text-muted-foreground">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6">
-          <p>© 2026 Biblioteca Digital Acadêmica. Todos os direitos reservados.</p>
+          <p>© 2026 Biblioteca Digital • IFMS</p>
           <div className="flex gap-4">
             <span>Horário: Seg-Sex, 08h às 22h</span>
             <span>Autora: Jhoana Batista Julião</span>

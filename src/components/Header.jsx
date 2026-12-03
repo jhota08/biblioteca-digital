@@ -16,7 +16,7 @@ export default function Header({ loanedCount, darkMode, onToggleDark }) {
               Biblioteca Digital
             </h1>
             <p className="hidden text-xs text-muted-foreground sm:inline">
-              Acervo Acadêmico & Pesquisa
+              Catálogo e Empréstimo de Livros
             </p>
           </div>
         </div>

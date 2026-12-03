@@ -31,7 +31,7 @@ export default function BookGrid({ books, onToggleLoan }) {
   if (books.length === 0) {
     return (
       <div className="rounded-xl border border-dashed border-border py-12 text-center text-muted-foreground">
-        Nenhum livro encontrado com esse filtro.
+        Nenhum livro encontrado com esse filtro
       </div>
     );
   }

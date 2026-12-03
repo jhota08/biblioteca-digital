@@ -24,7 +24,7 @@ export default function ActivityPanel() {
       </CardHeader>
       <CardContent>
         {activities.length === 0 ? (
-          <p className="text-sm text-muted-foreground">Nenhuma atividade registrada ainda.</p>
+          <p className="text-sm text-muted-foreground">Nenhuma atividade registrada ainda</p>
         ) : (
           <ul className="space-y-2 text-xs">
             {activities.map((act, index) => (
